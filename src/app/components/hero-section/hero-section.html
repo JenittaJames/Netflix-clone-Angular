@@ -1,0 +1,28 @@
+<div class="hero-container" [style.backgroundImage]="'url(' + featuredMovie.image + ')'">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1 class="hero-title">{{ featuredMovie.title }}</h1>
+    <p class="hero-description">{{ featuredMovie.description }}</p>
+    <div class="hero-actions">
+      <button class="hero-btn play-btn">Play</button>
+      <button (click)="openModal()" class="hero-btn info-btn">More Info</button>
+
+
+      <div class="modal-backdrop" [class.show]="showModal" (click)="closeModal()"
+        [attr.hidden]="!showModal ? true : null">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+    
+    <!-- Movie Poster -->
+    <img [src]="featuredMovie.image" alt="{{ featuredMovie.title }}" class="modal-poster">
+
+    <h2>{{ featuredMovie.title }}</h2>
+    <p><strong>{{ featuredMovie.year }}</strong> {{ featuredMovie.rating }}</p>
+    <p>{{ featuredMovie.description }}</p>
+    <button (click)="closeModal()">Close</button>
+  </div>
+</div>
+
+
+    </div>
+  </div>
+</div>

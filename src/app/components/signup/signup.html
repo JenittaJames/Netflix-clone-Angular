@@ -1,0 +1,16 @@
+<div class="signup-bg">
+  <div class="signup-container">
+    <h1 class="netflix-logo">Netflix</h1>
+    <h3 class="signup-title">Sign Up</h3>
+    <div>
+      <div class="error">{{errorMsg}}</div>
+      <input type="text" [(ngModel)]="userEmail" placeholder="Email" />
+      <input type="password" [(ngModel)]="userPassword" placeholder="Password" />
+      <button (click)="register(userEmail,userPassword)" class="signup-btn">Sign Up</button>
+      <div class="signup-options">
+        <span>Already have an account?</span>
+        <button routerLink="/login" class="signin-btn">Sign In Now</button>
+      </div>
+    </div>
+  </div>
+</div>

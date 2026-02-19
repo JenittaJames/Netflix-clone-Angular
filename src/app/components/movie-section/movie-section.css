@@ -1,0 +1,119 @@
+.movie-row {
+  margin-bottom: 2rem;
+  margin-top: -1.5rem;
+}
+
+.row-title {
+  color: #fff;
+  font-size: 2rem;
+  margin-left: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.row-posters {
+  display: flex;
+  overflow-x: auto;
+  padding: 1rem;
+  scrollbar-width: none;
+}
+
+.row-posters::-webkit-scrollbar {
+  display: none;
+}
+
+.row-poster {
+  width: 209px;
+  height: 286px;
+  margin-right: 1rem;
+  border-radius: 0.2rem;
+  transition: transform 0.3s;
+  cursor: pointer;
+  object-fit: cover;
+}
+
+
+.row-poster:hover {
+  transform: scale(1.07);
+  z-index: 2;
+}
+
+
+
+.modal-backdrop {
+  position: fixed;          /* Stay in place */
+  top: 0;
+  left: 0;
+  width: 100vw;             /* Full viewport width */
+  height: 100vh;            /* Full viewport height */
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 1000;            /* High z-index to overlay all content */
+  display: flex;            /* Flex layout to center children */
+  align-items: center;      /* Center vertically */
+  justify-content: center;  /* Center horizontally */
+}
+
+.modal-content {
+  background: #111;
+  color: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 90%;
+  position: relative;
+  text-align: justify;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.3s ease-in-out;
+  z-index: 1010;            /* Above backdrop */
+}
+
+/* Resize poster inside modal */
+.modal-poster {
+  width: 100%;
+  max-height: 250px;   /* limit image height */
+  object-fit: cover;   /* crop instead of stretching */
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #fff;
+}
+
+.modal-content h2 {
+  font-size: 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0.5rem 0;
+}
+
+.modal-content p {
+  font-size: 0.9rem;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.4;
+  color: #ddd;
+}
+
+
+
+.movie-meta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  margin-bottom: 0.7rem;
+  margin-top: 0.2rem;
+  color: #fff;
+}
+
+.movie-meta .dot {
+  font-size: 1.2rem;
+  color: #ccc;
+}
+

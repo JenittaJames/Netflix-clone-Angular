@@ -1,0 +1,34 @@
+<div class="movie-row">
+  <h2 class="row-title">Trending Now</h2>
+  <div class="row-posters">
+    @for (movie of popularMovies; track movie.id) {
+    <img class="row-poster" [src]="movie.image" [alt]="movie.title" (click)="openModal(movie)" />
+    }
+  </div>
+</div>
+
+<div class="movie-row">
+  <h2 class="row-title">Popular Movies</h2>
+  <div class="row-posters">
+    @for (movie of trendingMovies; track movie.id) {
+    <img class="row-poster" [src]="movie.image" [alt]="movie.title" (click)="openModal(movie)" />
+    }
+  </div>
+</div>
+
+
+@if (showModal) {
+<div class="modal-backdrop" (click)="closeModal()">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+    <span class="close-btn" (click)="closeModal()">×</span>
+    <img [src]="featuredMovie?.image" [alt]="featuredMovie?.title" class="modal-poster" />
+    <h2>{{ featuredMovie?.title }}</h2>
+    <div class="movie-meta">
+      <span>{{ featuredMovie?.year }}</span>
+      <span class="dot">&#8226;</span>
+      <span>{{ featuredMovie?.rating }}</span>
+    </div>
+    <p>{{ featuredMovie?.description }}</p>
+  </div>
+</div>
+}

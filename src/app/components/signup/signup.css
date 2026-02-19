@@ -1,0 +1,90 @@
+.signup-bg {
+  background: linear-gradient(to top, rgba(0,0,0,.8) 60%, rgba(0,0,0,.3) 100%), url('/netflix-bg.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.signup-container {
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 6px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.5);
+  padding: 3rem 2.5rem 2rem 2.5rem;
+  min-width: 340px;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+}
+
+.netflix-logo {
+  color: #e50914;
+  font-family: 'Arial Black', sans-serif;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+.signup-title {
+  color: #fff;
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  margin-bottom: 1.1rem;
+  padding: 0.7rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 3px;
+  background: #333;
+  color: #fff;
+  outline: none;
+}
+
+.signup-btn {
+  width: 100%;
+  background: #e50914;
+  color: #fff;
+  border: none;
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 0.8rem 0;
+  border-radius: 3px;
+  margin-bottom: 1.6rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.signup-btn:hover {
+  background: #f6121d;
+}
+
+.signup-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #b3b3b3;
+  font-size: 0.95rem;
+}
+
+.signin-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  font-weight: 500;
+  margin-left: 0.7rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.error {
+  color: #f44336;
+  font-size: 13px;
+  margin-bottom: 8px;
+  font-weight: 500;
+  text-align: left;
+}
